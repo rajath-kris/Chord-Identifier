@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CHORD IDENTIFIER</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="crt-overlay" aria-hidden="true"></div>
+
+    <div class="screen">
+
+        <!-- HEADER -->
+        <div class="panel header-panel">
+            <span class="title">&#9834;&#9834; CHORD IDENTIFIER v1.0 &#9834;&#9834;</span>
+            <button id="start-btn" class="pixel-btn">[ START MIC ]</button>
+            <button id="test-btn" class="pixel-btn test-btn">[ TEST ]</button>
+        </div>
+
+        <!-- STATUS BAR -->
+        <div class="panel status-panel">
+            <span id="status-dot" class="dot idle"></span>
+            <span id="status-text">READY. PRESS START MIC.</span>
+        </div>
+
+        <!-- NOTE CARDS -->
+        <div class="panel notes-panel">
+            <div class="note-card" id="note-0">
+                <div class="note-name">--</div>
+                <div class="note-freq"></div>
+            </div>
+            <div class="note-card" id="note-1">
+                <div class="note-name">--</div>
+                <div class="note-freq"></div>
+            </div>
+            <div class="note-card" id="note-2">
+                <div class="note-name">--</div>
+                <div class="note-freq"></div>
+            </div>
+        </div>
+
+        <!-- CHORD DISPLAY -->
+        <div class="panel chord-panel">
+            <div id="chord-name" class="chord-name">---</div>
+            <div class="confidence-row">
+                <span class="conf-label">CONFIDENCE:</span>
+                <span id="confidence-bar" class="conf-bar">&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;&#9617;</span>
+                <span id="confidence-value" class="conf-val">0%</span>
+            </div>
+        </div>
+
+        <!-- ALTERNATIVES -->
+        <div class="panel also-panel">
+            <span id="also-chords"></span>
+        </div>
+
+        <!-- ERROR MESSAGE -->
+        <div id="error-msg" class="error-msg" style="display:none;"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
