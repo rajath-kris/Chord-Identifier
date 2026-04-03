@@ -186,8 +186,8 @@ const MIN_CONFIDENCE = 0.60;
 function penalizedSim(chroma, template) {
     let reward = 0, penalty = 0;
     for (let i = 0; i < 12; i++) {
-        reward  += chroma[i] * template[i];
-        penalty += chroma[i] * (1 - template[i]);
+        reward += chroma[i] * template[i];
+        if (template[i] < 0.01) penalty += chroma[i]; // only penalize truly absent notes
     }
     return reward - PENALTY_FACTOR * penalty;
 }
